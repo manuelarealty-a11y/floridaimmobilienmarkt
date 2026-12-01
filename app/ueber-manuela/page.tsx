@@ -86,7 +86,7 @@ export default function UeberManuelaPage() {
         </div>
         <div>
           <div className="relative mx-auto h-96 w-full max-w-sm overflow-hidden rounded-2xl shadow-lg">
-            <Image src="https://floridaimmobilienkauf.de/manuela.jpg" alt="Manuela Schinagl" fill className="object-cover" />
+            <Image src="/images/manuela-valuation.webp" alt="Manuela Schinagl" fill className="object-cover" />
           </div>
           <div className="mx-auto mt-4 flex max-w-sm items-center justify-center gap-2 text-sm text-stone-600">
             <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
