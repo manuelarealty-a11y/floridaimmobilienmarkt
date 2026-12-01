@@ -7,7 +7,7 @@ export function CookieBanner() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const consent = window.localStorage.getItem("fim-cookie-consent");
+    const consent = window.localStorage.getItem("fim-cookie-consent-v2");
     if (!consent) setVisible(true);
     // Jeder Link/Button kann den Banner erneut öffnen: window.dispatchEvent(new Event("open-cookie-settings"))
     const reopen = () => setVisible(true);
@@ -16,7 +16,25 @@ export function CookieBanner() {
   }, []);
 
   const accept = (value: "all" | "necessary") => {
-    window.localStorage.setItem("fim-cookie-consent", value);
+    window.localStorage.setItem("fim-cookie-consent-v2", value);
+    // Auswahl an Google Consent Mode v2 (Analytics + Werbung) weitergeben,
+    // sofern gtag geladen ist.
+    try {
+      const w = window as unknown as {
+        gtag?: (...args: unknown[]) => void;
+      };
+      if (typeof w.gtag === "function") {
+        const granted = value === "all" ? "granted" : "denied";
+        w.gtag("consent", "update", {
+          analytics_storage: granted,
+          ad_storage: granted,
+          ad_user_data: granted,
+          ad_personalization: granted,
+        });
+      }
+    } catch {
+      // ignore
+    }
     window.dispatchEvent(new Event("cookie-consent-updated"));
     setVisible(false);
   };
@@ -44,8 +62,8 @@ export function CookieBanner() {
           <p className="text-sm text-stone-600">
             🍪 Wir verwenden Cookies, um Ihnen das beste Erlebnis zu bieten und
             unsere Website zu verbessern. Notwendige Cookies sind immer aktiv.
-            Mit „Alle akzeptieren“ erlauben Sie zusätzlich Marketing-Cookies
-            (Meta Pixel).{" "}
+            Mit „Alle akzeptieren“ erlauben Sie zusätzlich Analyse-Cookies
+            (Google Analytics) und Marketing-Cookies (Meta Pixel).{" "}
             <a href="/cookies" className="underline hover:text-[#0f6b5c]">
               Cookie-Richtlinie
             </a>

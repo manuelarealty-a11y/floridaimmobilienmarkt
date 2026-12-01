@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 // Meta Pixel – loads ONLY after the visitor chooses "Alle akzeptieren".
 const PIXEL_ID = "1702488940844943";
-const CONSENT_KEY = "fim-cookie-consent";
+const CONSENT_KEY = "fim-cookie-consent-v2";
 const CONSENT_EVENT = "cookie-consent-updated";
 
 function hasConsent(): boolean {
