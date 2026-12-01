@@ -175,7 +175,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="relative mx-auto h-96 w-full max-w-sm overflow-hidden rounded-2xl shadow-lg">
               <Image
-                src="https://floridaimmobilienkauf.de/manuela.jpg"
+                src="/images/manuela-about.webp"
                 alt="Manuela Schinagl – Immobilienmaklerin Florida"
                 fill
                 className="object-cover"
