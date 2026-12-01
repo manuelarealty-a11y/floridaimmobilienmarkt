@@ -96,6 +96,56 @@ export default function RootLayout({
   return (
     <html lang="de">
       <head>
+        {/* Google Consent Mode v2 – muss vor jedem gtag/GA-Tag laufen.
+            Standard = abgelehnt. Der Cookie-Banner aktualisiert dies über
+            gtag('consent','update', ...), sobald der Besucher wählt, oder
+            stellt eine gespeicherte frühere Wahl beim Laden wieder her.
+            Speicher-Schlüssel ist v2: Der Banner-Text wurde geändert und
+            erwähnt nun Google Analytics, daher werden unter dem alten
+            Schlüssel gespeicherte Entscheidungen (die nur das Meta-Pixel
+            erwähnten) nicht übernommen. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){ window.dataLayer.push(arguments); }
+              gtag('consent', 'default', {
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                ad_personalization: 'denied',
+                analytics_storage: 'denied',
+                wait_for_update: 500
+              });
+              window.gtag = window.gtag || gtag;
+              try {
+                var stored = localStorage.getItem('fim-cookie-consent-v2');
+                if (stored === 'all') {
+                  gtag('consent', 'update', {
+                    ad_storage: 'granted',
+                    ad_user_data: 'granted',
+                    ad_personalization: 'granted',
+                    analytics_storage: 'granted'
+                  });
+                }
+              } catch (e) {}
+            `,
+          }}
+        />
+        {/* Google Analytics 4 – Mess-ID G-H99MEYRF0N (Property "Florida Immobilienmarkt").
+            Die Consent-Mode-v2-Standards oben gelten: Es wird nichts erfasst,
+            bis der Besucher im Banner Analyse-Cookies akzeptiert. */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-H99MEYRF0N"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              gtag('js', new Date());
+              gtag('config', 'G-H99MEYRF0N');
+            `,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

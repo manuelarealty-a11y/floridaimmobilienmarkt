@@ -14,6 +14,18 @@ export default function CookiesPage() {
           Diese Cookies sind für den Betrieb der Website erforderlich und können in
           unseren Systemen nicht deaktiviert werden.
         </p>
+        <h2>Optionale Cookies (Analyse)</h2>
+        <p>
+          Nur mit Ihrer Zustimmung („Alle akzeptieren“ im Cookie-Banner) setzen
+          wir Google Analytics 4 (Google Ireland Limited) ein, um zu verstehen,
+          wie Besucher unsere Website nutzen. Es wird erst nach Ihrer
+          Einwilligung geladen; vorher findet keine Verbindung zu Google
+          Analytics statt. Erfasst werden u.&nbsp;a. die aufgerufenen Seiten,
+          Browser- und Geräteinformationen sowie Ihre ungefähre Region. Ihre
+          IP-Adresse wird von Google für die Standortbestimmung verwendet, aber
+          nicht gespeichert. Weitere Informationen finden Sie in der{" "}
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.
+        </p>
         <h2>Optionale Cookies (Marketing)</h2>
         <p>
           Nur mit Ihrer Zustimmung („Alle akzeptieren“ im Cookie-Banner) setzen wir

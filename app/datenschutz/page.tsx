@@ -62,9 +62,12 @@ export default function DatenschutzPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-stone-900 mb-3">4. Cookies &amp; Meta-Pixel (Marketing)</h2>
+          <h2 className="text-xl font-bold text-stone-900 mb-3">4. Cookies, Google Analytics &amp; Meta-Pixel</h2>
           <p>
             Diese Website verwendet <strong>technisch notwendige Cookies</strong>, die für den ordnungsgemäßen Betrieb der Website erforderlich sind. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO sowie § 25 Abs. 2 TDDDG; hierfür ist keine Einwilligung erforderlich.
+          </p>
+          <p className="mt-2">
+            <strong>Google Analytics:</strong> Wenn Sie im Cookie-Banner „Alle akzeptieren“ wählen, setzen wir mit Ihrer ausdrücklichen Einwilligung Google Analytics 4 (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) ein, um zu verstehen, wie Besucher unsere Website nutzen. Es wird erst nach Ihrer Einwilligung geladen; vorher findet keine Verbindung zu Google Analytics statt. Erfasst werden u.&nbsp;a. die aufgerufenen Seiten, Browser- und Geräteinformationen, die Referrer-URL sowie Ihre ungefähre Region. Ihre IP-Adresse wird von Google für die Standortbestimmung verwendet, aber nicht gespeichert. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-[#0f6b5c] hover:underline">Datenschutzerklärung von Google</a>.
           </p>
           <p className="mt-2">
             <strong>Meta-Pixel:</strong> Wenn Sie im Cookie-Banner „Alle akzeptieren“ wählen, setzen wir mit Ihrer ausdrücklichen Einwilligung das Meta-Pixel (Pixel-ID 1702488940844943) der Meta Platforms Ireland Limited, Merrion Road, Dublin 4, Irland („Meta“) ein. Das Pixel wird erst nach Ihrer Einwilligung geladen; vorher findet keine Verbindung zu Servern von Meta statt. Es erfasst u.&nbsp;a. Ihre IP-Adresse, Browser- und Geräteinformationen, die aufgerufene Seite, die Referrer-URL sowie eine Cookie-Kennung (z.&nbsp;B. „_fbp“). Zweck ist die Erfolgsmessung unserer Werbeanzeigen sowie die Bildung von Zielgruppen für Werbung auf Facebook und Instagram (Remarketing). Über alle unsere Websites hinweg kann dasselbe Pixel verwendet werden, um eine gemeinsame Zielgruppe zu bilden.
