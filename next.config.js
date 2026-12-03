@@ -20,6 +20,71 @@ const nextConfig = {
         destination: "https://floridaimmobilienkauf.de/objekte/:slug",
         permanent: true,
       },
+      // Junk URLs from earlier editions (Google Search Console, Dec 3,
+      // 2026: 12 pages 404ing). The /immobilien/* pages were property
+      // listings, so they go to the listings on kauf.de (same pattern
+      // as /objekte above); the /markt/<city> reports go to the
+      // matching /regionen/<city> page; the rest go to the closest hub.
+      {
+        source: "/immobilien",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/immobilien/strandimmobilien",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/immobilien/wassergrundstuecke",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/immobilien/condos",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/immobilien/villen",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/immobilien/investitionsobjekte",
+        destination: "https://floridaimmobilienkauf.de/objekte",
+        permanent: true,
+      },
+      {
+        source: "/markt/naples",
+        destination: "/regionen/naples",
+        permanent: true,
+      },
+      {
+        source: "/markt/marco-island",
+        destination: "/regionen/marco-island",
+        permanent: true,
+      },
+      {
+        source: "/markt/bonita-springs",
+        destination: "/regionen/bonita-springs",
+        permanent: true,
+      },
+      {
+        source: "/markt/estero",
+        destination: "/regionen/estero",
+        permanent: true,
+      },
+      {
+        source: "/markt/investition",
+        destination: "/markt",
+        permanent: true,
+      },
+      {
+        source: "/regionen/fort-myers-beach",
+        destination: "/regionen",
+        permanent: true,
+      },
     ];
   },
 };
