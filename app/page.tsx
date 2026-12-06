@@ -143,21 +143,21 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Manuela */}
+      {/* Warum floridaimmobilienmarkt.de */}
       <section className="bg-white py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-2 md:items-center">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#0f6b5c]">Warum Manuela Realty International?</p>
+            <p className="text-sm uppercase tracking-[0.2em] text-[#0f6b5c]">Warum floridaimmobilienmarkt.de?</p>
             <h2 className="mt-2 font-serif text-3xl text-stone-900">
-              Ihre Brücke zwischen zwei Immobilienmärkten
+              Der Markt in Zahlen – jeden Monat neu
             </h2>
             <ul className="mt-8 space-y-5">
               {[
-                "Deutschsprachig – Beratung, Verhandlung und Abwicklung komplett auf Deutsch.",
-                "Vor Ort in Florida – 950 N. Collier Blvd, Marco Island – persönlich erreichbar.",
-                "17+ Jahre Marktkenntnis – seit 2009 aktiv im SW-Florida Immobilienmarkt.",
-                "Top bewertet – 5,0/5,0, 49 Bewertungen auf RateMyAgent, 17 auf Google.",
-                "Lizenzierte Maklerin – Florida Real Estate Broker BK3216655.",
+                "Monatlicher Marktbericht – Medianpreise, Angebotslage, Verkaufsdauer und Zinsniveau für Naples & Collier County, jeden Monat neu. Aktuell: Oktober 2026.",
+                "Regionen im Vergleich – Naples, Marco Island, Bonita Springs und Estero getrennt betrachtet, weil sich die Märkte unterschiedlich entwickeln.",
+                "Condos gegen Einfamilienhäuser – die Kluft zwischen den Segmenten wird in jedem Bericht getrennt ausgewiesen.",
+                "Auf Deutsch erklärt – was die Zahlen für Käufer aus Deutschland, Österreich und der Schweiz bedeuten.",
+                "Ohne Maklerwerbung – hier stehen Marktdaten im Mittelpunkt; wer kaufen will, findet die Kaufberatung auf der Schwesterseite floridaimmobilienkauf.de.",
               ].map((t) => (
                 <li key={t} className="flex gap-3 text-stone-700">
                   <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0f6b5c]" />
@@ -166,10 +166,10 @@ export default function HomePage() {
               ))}
             </ul>
             <Link
-              href="/ueber-manuela"
+              href="/markt"
               className="mt-8 inline-flex items-center gap-1 text-sm font-medium text-[#0f6b5c] hover:underline"
             >
-              Mehr über Manuela <ArrowRight className="h-4 w-4" />
+              Zum aktuellen Marktbericht <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
           <div className="relative">
