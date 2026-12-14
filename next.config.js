@@ -85,6 +85,15 @@ const nextConfig = {
         destination: "/regionen",
         permanent: true,
       },
+      // Natural German URL for the market report (Dec 14, 2026 link
+      // audit: only broken destination of 443 checked). The report
+      // lives at /markt; nothing links to /marktbericht, so this
+      // only catches typed/guessed URLs.
+      {
+        source: "/marktbericht",
+        destination: "/markt",
+        statusCode: 301,
+      },
     ];
   },
 };
