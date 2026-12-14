@@ -13,32 +13,81 @@ const BASE_URL = "https://floridaimmobilienmarkt.de";
 // Marktberichte sind seit der Bereinigung von floridaimmobilienkauf.de
 // exklusiver, einzigartiger Content dieser Domain und werden daher aktiv
 // gelistet.
-export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = [
-    { path: "", changeFrequency: "weekly" as const, priority: 1 },
-    { path: "/regionen", changeFrequency: "monthly" as const, priority: 0.8 },
-    { path: "/markt", changeFrequency: "weekly" as const, priority: 0.9 },
-    { path: "/blog", changeFrequency: "weekly" as const, priority: 0.8 },
-  ].map((r) => ({
-    url: `${BASE_URL}${r.path}`,
-    lastModified: new Date(),
-    changeFrequency: r.changeFrequency,
-    priority: r.priority,
-  }));
+// Ehrliche lastModified-Angaben: kein pauschales "new Date()" (das behauptet
+// bei jedem Deploy frische Inhalte und wird von Google ignoriert).
+// Nur Seiten mit bekanntem Änderungsdatum tragen ein festes Datum —
+// beim nächsten inhaltlichen Update dieser Seiten hier anpassen.
+// Alle übrigen Seiten lassen lastModified weg; Blog-Beiträge nutzen
+// ihr eigenes Veröffentlichungsdatum.
+const UPDATED_2026_12_14 = new Date("2026-12-14");
 
-  const regionRoutes = regions.map((r) => ({
+// Blog-Daten stehen als deutscher Text in den Post-Daten
+// (z. B. "3. November 2026"); new Date() parst davon nur einen Teil,
+// daher die Monatsnamen hier explizit abbilden.
+const GERMAN_MONTHS: Record<string, number> = {
+  Januar: 0,
+  Februar: 1,
+  "März": 2,
+  April: 3,
+  Mai: 4,
+  Juni: 5,
+  Juli: 6,
+  August: 7,
+  September: 8,
+  Oktober: 9,
+  November: 10,
+  Dezember: 11,
+};
+
+function parseGermanDate(value: string): Date | undefined {
+  const match = value.match(/^(\d{1,2})\.\s+(\S+)\s+(\d{4})$/);
+  if (!match) return undefined;
+  const month = GERMAN_MONTHS[match[2]];
+  if (month === undefined) return undefined;
+  return new Date(Date.UTC(Number(match[3]), month, Number(match[1])));
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const staticRoutes: MetadataRoute.Sitemap = [
+    {
+      url: BASE_URL,
+      lastModified: UPDATED_2026_12_14,
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+    {
+      url: `${BASE_URL}/regionen`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/markt`,
+      lastModified: UPDATED_2026_12_14,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/blog`,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+  ];
+
+  const regionRoutes: MetadataRoute.Sitemap = regions.map((r) => ({
     url: `${BASE_URL}/regionen/${r.slug}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
-  const blogRoutes = blogPosts.map((p) => ({
-    url: `${BASE_URL}/blog/${p.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.65,
-  }));
+  const blogRoutes: MetadataRoute.Sitemap = blogPosts.map((p) => {
+    const lastModified = parseGermanDate(p.date);
+    return {
+      url: `${BASE_URL}/blog/${p.slug}`,
+      ...(lastModified ? { lastModified } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.65,
+    };
+  });
 
   return [...staticRoutes, ...regionRoutes, ...blogRoutes];
 }
