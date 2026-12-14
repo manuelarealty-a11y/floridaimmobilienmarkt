@@ -1,8 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Star, ShieldCheck, ExternalLink } from "lucide-react";
-import { site, regions } from "@/lib/site";
-import { blogPosts } from "@/lib/all-posts";
+import { site, regions, blogPosts } from "@/lib/site";
 
 const faqs = [
   {
@@ -132,6 +131,7 @@ export default function HomePage() {
                   src={r.image}
                   alt={`${r.name} Immobilien Florida`}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -154,7 +154,7 @@ export default function HomePage() {
             </h2>
             <ul className="mt-8 space-y-5">
               {[
-                "Monatlicher Marktbericht – Medianpreise, Angebotslage, Verkaufsdauer und Zinsniveau für Naples & Collier County, jeden Monat neu. Aktuell: November 2026.",
+                "Monatlicher Marktbericht – Medianpreise, Angebotslage, Verkaufsdauer und Zinsniveau für Naples & Collier County, jeden Monat neu. Aktuell: Oktober 2026.",
                 "Regionen im Vergleich – Naples, Marco Island, Bonita Springs und Estero getrennt betrachtet, weil sich die Märkte unterschiedlich entwickeln.",
                 "Condos gegen Einfamilienhäuser – die Kluft zwischen den Segmenten wird in jedem Bericht getrennt ausgewiesen.",
                 "Auf Deutsch erklärt – was die Zahlen für Käufer aus Deutschland, Österreich und der Schweiz bedeuten.",
@@ -179,6 +179,7 @@ export default function HomePage() {
                 src="/images/manuela-about.webp"
                 alt="Manuela Schinagl – Immobilienmaklerin Florida"
                 fill
+                sizes="(max-width: 640px) 100vw, 384px"
                 className="object-cover"
               />
             </div>
@@ -251,14 +252,14 @@ export default function HomePage() {
           </Link>
         </div>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {blogPosts.slice(0, 6).map((post) => (
+          {blogPosts.map((post) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
               className="group overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm transition-shadow hover:shadow-md"
             >
               <div className="relative h-48 w-full overflow-hidden">
-                <Image src={post.image} alt={post.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                <Image src={post.image} alt={post.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
               </div>
               <div className="p-5">
                 <p className="text-xs text-stone-500">{post.date} · {post.readTime}</p>
