@@ -28,7 +28,7 @@ export default async function RegionDetailPage({ params }: { params: Promise<{ s
   return (
     <div>
       <section className="relative h-72 w-full overflow-hidden md:h-96">
-        <Image src={region.image} alt={`${region.name} Immobilien Florida`} fill className="object-cover" />
+        <Image src={region.image} alt={`${region.name} Immobilien Florida`} fill sizes="100vw" className="object-cover" priority />
         <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 mx-auto max-w-7xl px-6 py-8">
           <p className="text-sm uppercase tracking-[0.2em] text-[#7fd9c4]">Region · Southwest Florida</p>

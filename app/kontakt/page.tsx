@@ -18,7 +18,7 @@ export default function KontaktPage() {
 
         <div>
           <div className="relative h-40 w-40 overflow-hidden rounded-2xl shadow-sm">
-            <Image src="https://floridaimmobilienkauf.de/manuela.jpg" alt="Manuela Schinagl" fill className="object-cover" />
+            <Image src="https://floridaimmobilienkauf.de/manuela.jpg" alt="Manuela Schinagl" fill sizes="160px" className="object-cover" />
           </div>
           <p className="mt-4 font-serif text-xl text-stone-900">Manuela Schinagl</p>
           <p className="text-sm text-stone-500">Lizenzierte Brokerin · Marco Island</p>
