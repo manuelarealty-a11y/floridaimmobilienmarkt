@@ -19,7 +19,7 @@ const BASE_URL = "https://floridaimmobilienmarkt.de";
 // beim nächsten inhaltlichen Update dieser Seiten hier anpassen.
 // Alle übrigen Seiten lassen lastModified weg; Blog-Beiträge nutzen
 // ihr eigenes Veröffentlichungsdatum.
-const UPDATED_2026_12_14 = new Date("2026-12-14");
+const UPDATED_2026_12_15 = new Date("2026-12-15");
 
 // Blog-Daten stehen als deutscher Text in den Post-Daten
 // (z. B. "3. November 2026"); new Date() parst davon nur einen Teil,
@@ -51,23 +51,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: BASE_URL,
-      lastModified: UPDATED_2026_12_14,
+      lastModified: UPDATED_2026_12_15,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${BASE_URL}/regionen`,
+      lastModified: UPDATED_2026_12_15,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/markt`,
-      lastModified: UPDATED_2026_12_14,
+      lastModified: UPDATED_2026_12_15,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/blog`,
+      lastModified: UPDATED_2026_12_15,
       changeFrequency: "weekly",
       priority: 0.8,
     },
@@ -75,6 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const regionRoutes: MetadataRoute.Sitemap = regions.map((r) => ({
     url: `${BASE_URL}/regionen/${r.slug}`,
+    lastModified: UPDATED_2026_12_15,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
