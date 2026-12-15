@@ -23,9 +23,9 @@ export const regions = [
     name: "Marco Island",
     tagline: "Exklusive Strandlage, Wasserfront-Immobilien, gehobenes Inselleben",
     image: "https://galaxy-prod.tlcdn.com/gen/db6a9019316a4ef8bd950a5f6f8a5878.png",
-    medianPrice: "ca. 805.000–875.000 $ (Median-Verkaufspreis)",
-    medianSource: "Realtor.com, September 2026; Zillow & Redfin, August 2026",
-    trend: "Realtor.com: 860.000 $ · 566 aktive Angebote",
+    medianPrice: "987.500 $ (12-Monats-Median)",
+    medianSource: "Domain Realty Group / County Records, 12 Monate bis 2. Oktober 2026 (816 Verkäufe)",
+    trend: "Nov. 2026: 55 Verkäufe (+22 %) · Bestand 416 (−24 %) · Condo-Median 714.500 $ (MIAAOR)",
     description:
       "Marco Island gilt als eine der exklusivsten Barriereinseln Südwestfloridas – kilometerlange weiße Sandstrände, türkisfarbenes Wasser und ein ruhiges Inselleben treffen auf gehobene Wasserfront-Architektur.",
     highlights: [
@@ -40,9 +40,9 @@ export const regions = [
     name: "Naples",
     tagline: "Fifth Avenue, Top-Golfanlagen, luxuriöse Condos & Villen",
     image: "https://galaxy-prod.tlcdn.com/gen/9c5e58ce919b463987a7ff55c96b90ac.png",
-    medianPrice: "ca. 575.000–625.000 $ (Median-Verkaufspreis)",
-    medianSource: "NABOR, August 2026; Realtor.com, September 2026",
-    trend: "NABOR: 575.000 $ · Realtor.com: 595.900 $",
+    medianPrice: "598.750 $ (Median, Oktober 2026)",
+    medianSource: "NABOR, Oktober 2026 – Collier County ohne Marco Island (offiziell, veröffentlicht 27. Nov. 2026)",
+    trend: "+4,1 % zum Vorjahr · Haus 750.000 $ · Condo 400.000 $ · Bestand 4.739 (−15,9 %)",
     description:
       "Naples verbindet mondäne Einkaufsmeilen wie die 5th Avenue South mit erstklassigen Golfclubs und einigen der teuersten Postleitzahlen der USA – etwa Port Royal und Pelican Bay.",
     highlights: [
@@ -57,9 +57,9 @@ export const regions = [
     name: "Bonita Springs",
     tagline: "Familienfreundlich, Naturparks, attraktive Preisspanne",
     image: "https://galaxy-prod.tlcdn.com/gen/233820ee371648748bc601e4cba423ba.png",
-    medianPrice: "ca. 525.000–545.000 $ (Median-Verkaufspreis)",
-    medianSource: "Realtor.com, September 2026; Redfin & Zillow, August 2026",
-    trend: "Realtor.com: 525.000 $ · Redfin: ca. 545.000 $",
+    medianPrice: "500.000 $ (3-Monats-Median Sep.–Nov. 2026)",
+    medianSource: "Worthington Realty / InfoSparks, September bis November 2026",
+    trend: "Haus 712.500 $ · Condo 380.000 $ (3 Monate Sep.–Nov. 2026)",
     description:
       "Bonita Springs bietet ein attraktives Preis-Leistungs-Verhältnis zwischen Naples und Fort Myers, mit Naturschutzgebieten, Golf-Communities und direktem Strandzugang.",
     highlights: [
@@ -74,9 +74,9 @@ export const regions = [
     name: "Estero",
     tagline: "Moderne Entwicklungen, hervorragende Infrastruktur",
     image: "https://galaxy-prod.tlcdn.com/gen/9997cc685ae94d17a65f6e8f35ad6d41.png",
-    medianPrice: "ca. 490.000–500.000 $ (Median-Verkaufspreis)",
-    medianSource: "Redfin & Zillow, August 2026",
-    trend: "Redfin: ca. 490.000 $ · Zillow: ca. 502.000 $",
+    medianPrice: "514.000 $ (3-Monats-Median Sep.–Nov. 2026)",
+    medianSource: "Worthington Realty / InfoSparks, September bis November 2026",
+    trend: "Haus 661.250 $ · Condo 338.200 $ (3 Monate Sep.–Nov. 2026)",
     description:
       "Estero zählt zu den am schnellsten wachsenden Gemeinden in Southwest Florida – mit modernen Golf- und See-Communities wie Miromar Lakes und exzellenter Infrastruktur.",
     highlights: [
@@ -90,7 +90,7 @@ export const regions = [
 
 type BlogPostContentBlock = { type: "h2" | "p"; text: string };
 
-type BlogPost = {
+export type BlogPost = {
   slug: string;
   title: string;
   seoTitle?: string;
@@ -286,27 +286,27 @@ export const blogPosts: BlogPost[] = [
 
 export const marketStats = [
   {
-    label: "Median-Verkaufspreis Naples",
-    value: "ca. 575.000–625.000 $",
-    trend: "flat" as "up" | "down" | "flat",
-    change: "NABOR Aug. 2026: 575.000 $ · Realtor.com Sep. 2026: 595.900 $",
+    label: "Median-Verkaufspreis Naples (Okt. 2026)",
+    value: "598.750 $",
+    trend: "up" as "up" | "down" | "flat",
+    change: "+4,1 % zum Vorjahr · NABOR, Oktober 2026, ohne Marco Island · Bestand 4.739 (−15,9 %)",
   },
   {
-    label: "Median-Verkaufspreis Marco Island",
-    value: "ca. 805.000–875.000 $",
-    trend: "flat" as const,
-    change: "Realtor.com Sep. 2026: 860.000 $ · Redfin Aug. 2026: ca. 874.000 $",
+    label: "Median-Verkaufspreis Marco Island (12 Monate)",
+    value: "987.500 $",
+    trend: "down" as const,
+    change: "12 Monate bis 2. Okt. 2026, County Records · Nov. 2026: 55 Verkäufe, Bestand 416 (−24 %, MIAAOR)",
   },
   {
-    label: "Median-Verkaufspreis Bonita Springs",
-    value: "ca. 525.000–545.000 $",
+    label: "Median-Verkaufspreis Bonita Springs (3 Monate)",
+    value: "500.000 $",
     trend: "flat" as const,
-    change: "Realtor.com Sep. 2026: 525.000 $ · Redfin/Zillow Aug. 2026: ca. 545.000 $",
+    change: "Sep.–Nov. 2026 · Worthington Realty/InfoSparks · Haus 712.500 $ · Condo 380.000 $",
   },
   {
-    label: "Median-Verkaufspreis Estero",
-    value: "ca. 490.000–500.000 $",
+    label: "Median-Verkaufspreis Estero (3 Monate)",
+    value: "514.000 $",
     trend: "flat" as const,
-    change: "Redfin Aug. 2026: ca. 490.000 $ · Zillow Aug. 2026: ca. 502.000 $",
+    change: "Sep.–Nov. 2026 · Worthington Realty/InfoSparks · Haus 661.250 $ · Condo 338.200 $",
   },
 ];

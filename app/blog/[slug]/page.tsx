@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { site } from "@/lib/site";
-import { blogPosts } from "@/lib/all-posts";
-import { novemberReport } from "@/lib/blog-november-2026";
+import { blogPosts, getRichReport } from "@/lib/all-posts";
+import type { BlogContentBlock } from "@/lib/blog-november-2026";
 import { BlogRich } from "@/components/blog-rich";
 
 const BASE = "https://floridaimmobilienmarkt.de";
@@ -13,7 +13,7 @@ const plain = (t: string) =>
 
 // Build the FAQPage schema from the visible FAQ (each h3 + the paragraph that follows),
 // so schema and page can never drift apart.
-function faqFromContent(blocks: typeof novemberReport.content) {
+function faqFromContent(blocks: BlogContentBlock[]) {
   const start = blocks.findIndex((b) => b.type === "h2" && b.text.startsWith("Häufige Fragen"));
   if (start < 0) return [];
   const out: { "@type": "Question"; name: string; acceptedAnswer: { "@type": "Answer"; text: string } }[] = [];
@@ -36,8 +36,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = blogPosts.find((x) => x.slug === slug);
   if (!post) return {};
-  if (slug === novemberReport.slug) {
-    const m = novemberReport.meta;
+  const rich = getRichReport(slug);
+  if (rich) {
+    const m = rich.meta;
     const url = `${BASE}/blog/${slug}`;
     return {
       title: { absolute: m.title },
@@ -76,7 +77,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const post = blogPosts.find((x) => x.slug === slug);
   if (!post) notFound();
-  const rich = slug === novemberReport.slug ? novemberReport : null;
+  const rich = getRichReport(slug) ?? null;
 
   return (
     <article className="mx-auto max-w-3xl px-6 py-16">
