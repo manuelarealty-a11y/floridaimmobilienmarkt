@@ -111,6 +111,11 @@ export function SiteFooter() {
                 Bewertungen (RateMyAgent)
               </a>
             </li>
+            <li>
+              <a href="https://activerain.com/profile/manuelarealty" target="_blank" rel="noreferrer" className="hover:text-white">
+                ActiveRain-Profil
+              </a>
+            </li>
           </ul>
         </div>
 
