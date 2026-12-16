@@ -116,6 +116,16 @@ export function SiteFooter() {
                 ActiveRain-Profil
               </a>
             </li>
+            <li>
+              <a href="https://www.realtor.com/realestateagents/56803ee27e54f701001ef30b" target="_blank" rel="noreferrer" className="hover:text-white">
+                Realtor.com-Profil
+              </a>
+            </li>
+            <li>
+              <a href="https://www.zillow.com/profile/Manuela%20Realty%20Marco" target="_blank" rel="noreferrer" className="hover:text-white">
+                Zillow-Profil
+              </a>
+            </li>
           </ul>
         </div>
 
