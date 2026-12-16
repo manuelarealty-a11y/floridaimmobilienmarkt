@@ -110,7 +110,7 @@ export const blogPosts: BlogPost[] = [
     date: "1. Oktober 2026",
     readTime: "7 Min. Lesezeit",
     excerpt:
-      "Marktbericht Oktober 2026: Medianpreise, Angebotslage, Verkaufsdauer und Zinsniveau in Naples & Collier County – plus die wachsende Kluft zwischen Condos und Einfamilienhäusern.",
+      "Marktbericht Oktober 2026: Medianpreise, Angebotslage, Verkaufsdauer und Zinsen in Naples und Collier County – Condos und Einfamilienhäuser driften auseinander.",
     image: "https://g.tlcdn.com/view/6f29477b4cd04f14b43b7c1e135c57db.jpg",
     imageAlt: "Luftaufnahme der Küste von Naples, Florida bei Sonnenuntergang",
     content: [
@@ -259,7 +259,7 @@ export const blogPosts: BlogPost[] = [
     date: "1. August 2026",
     readTime: "6 Min. Lesezeit",
     excerpt:
-      "Seit mehr als zwei Jahrzehnten begleite ich deutschsprachige Investoren bei ihren Immobilienprojekten in Southwest Florida. Die Region hat sich zu einem der gefragtesten Investmentmärkte der USA entwickelt.",
+      "Seit mehr als zwei Jahrzehnten begleite ich deutschsprachige Investoren in Southwest Florida – eine der gefragtesten Investmentregionen der USA.",
     image: "https://galaxy-prod.tlcdn.com/gen/2d6d7af5905a4100a3db32783b11ab94.png",
   },
   {
@@ -269,7 +269,7 @@ export const blogPosts: BlogPost[] = [
     date: "1. Juli 2026",
     readTime: "6 Min. Lesezeit",
     excerpt:
-      "Unsere monatliche Datenauswertung zeigt: Zwischen Juni und November verschiebt sich die Nachfrage in SW-Florida saisonal – Inventar, Preisverhandlungsspielraum und Tage-bis-Verkauf entwickeln sich in Naples, Marco Island, Bonita Springs und Estero unterschiedlich stark.",
+      "Monatliche Datenauswertung: Zwischen Juni und November verschiebt sich die Nachfrage in SW-Florida saisonal – Inventar und Tage-bis-Verkauf im Vergleich.",
     image: "https://galaxy-prod.tlcdn.com/gen/bca8a3774ce8459a93714de64dea8014.png",
   },
   {
@@ -279,7 +279,7 @@ export const blogPosts: BlogPost[] = [
     date: "9. Juni 2026",
     readTime: "6 Min. Lesezeit",
     excerpt:
-      "Im Regionsvergleich Juni 2026 zeigen sich deutliche Unterschiede: Während Naples weiter zulegt, kühlen Bonita Springs und Estero leicht ab. Ein datengestützter Überblick über Medianpreise, Tage-bis-Verkauf und Angebotsdichte in allen vier SW-Florida-Regionen.",
+      "Regionsvergleich Juni 2026: Naples legt weiter zu, Bonita Springs und Estero kühlen leicht ab – Medianpreise, Tage-bis-Verkauf und Angebotsdichte im Überblick.",
     image: "https://galaxy-prod.tlcdn.com/gen/017994a446204c5cbbb596b09c095d66.png",
   },
 ];
