@@ -28,6 +28,79 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // German spare-domain hosts, lane fix Dec 19, 2026 (apex RedirHub/Hover; www+broken apex via Vercel)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.floridaimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.floridaimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.floridaimmobilienmarkt.ch" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.floridaimmobilienmarkt.ch&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.naplesimmobilienmarkt.de" }],
+        destination: "https://floridaimmobilienmarkt.de/regionen/naples?utm_source=www.naplesimmobilienmarkt.de&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.bonitaimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/regionen/bonita-springs?utm_source=www.bonitaimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.miamiimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.miamiimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.miamiimmobilienmarkt.de" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.miamiimmobilienmarkt.de&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.miamibeachimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.miamibeachimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.miamibeachimmobilienmarkt.de" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.miamibeachimmobilienmarkt.de&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.fortmyersimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.fortmyersimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.fortmyersimmobilienmarkt.de" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=www.fortmyersimmobilienmarkt.de&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.marcoislandimmobilienmarkt.de" }],
+        destination: "https://floridaimmobilienmarkt.de/regionen/marco-island?utm_source=www.marcoislandimmobilienmarkt.de&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "miamibeachimmobilienmarkt.com" }],
+        destination: "https://floridaimmobilienmarkt.de/?utm_source=miamibeachimmobilienmarkt.com&utm_medium=redirect&utm_campaign=vercel",
+        permanent: true,
+      },
       {
         source: "/objekte",
         destination: "https://floridaimmobilienkauf.de/objekte",
