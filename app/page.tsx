@@ -94,7 +94,7 @@ export default function HomePage() {
           <div className="mt-14 grid max-w-2xl grid-cols-2 gap-6 sm:grid-cols-4">
             {[
               ["17+", "Jahre Erfahrung"],
-              ["5,0/5,0", "49 Reviews"],
+              ["5,0/5,0", "50 Reviews"],
               ["4", "Regionen SW-Florida"],
               [site.license, "FL-Maklerlizenz"],
             ].map(([n, l]) => (
@@ -188,7 +188,7 @@ export default function HomePage() {
               <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
               5,0 / 5,0 ·{" "}
               <a href={site.rateMyAgent} target="_blank" rel="noreferrer" className="underline">
-                49 Bewertungen
+                50 Bewertungen
               </a>
             </div>
           </div>
