@@ -66,7 +66,7 @@ export default function KontaktPage() {
             </p>
             <p className="mt-2 text-xs text-stone-500">— Klaus &amp; Brigitte M. · RateMyAgent</p>
             <a href={site.rateMyAgent} target="_blank" rel="noreferrer" className="mt-2 block text-xs text-[#0f6b5c] hover:underline">
-              49 Bewertungen auf RateMyAgent · 17 auf Google
+              50 Bewertungen auf RateMyAgent · 17 auf Google
             </a>
           </div>
 

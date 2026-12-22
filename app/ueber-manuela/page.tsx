@@ -14,7 +14,7 @@ const stats = [
   ["17+", "Jahre in SW-Florida"],
   ["2009", "FL Real Estate License seit"],
   ["3×", "Collier County Top 5 Agent"],
-  ["49", "Fünf-Sterne-Bewertungen"],
+  ["50", "Fünf-Sterne-Bewertungen"],
 ];
 
 const qualifications = [
@@ -92,7 +92,7 @@ export default function UeberManuelaPage() {
             <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
             5,0 / 5,0 ·{" "}
             <a href={site.rateMyAgent} target="_blank" rel="noreferrer" className="underline">
-              49 Reviews RateMyAgent
+              50 Reviews RateMyAgent
             </a>
           </div>
         </div>
