@@ -15,7 +15,7 @@ const serif = Playfair_Display({
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 const BASE_URL = "https://floridaimmobilienmarkt.de";
-const TITLE = "Immobilienmarkt Southwest Florida | Marktberichte auf Deutsch";
+const TITLE = "Immobilienmarkt Florida | Marktberichte auf Deutsch";
 const DESCRIPTION =
   "Monatliche Marktberichte, Preisanalysen und Regionsdaten für den Immobilienmarkt in Marco Island, Naples, Bonita Springs & Estero – von Maklerin Manuela Schinagl auf Deutsch.";
 
