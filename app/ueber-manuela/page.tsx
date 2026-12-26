@@ -7,50 +7,25 @@ export const metadata = {
   title: "Manuela Schinagl | Immobilienmaklerin Florida Deutsch",
   alternates: { canonical: "https://floridaimmobilienkauf.de/ueber-manuela" },
   description:
-    "Manuela Schinagl – Österreicherin, Brokerin in SW-Florida seit 2009. 3× Top 5 Agent (RateMyAgent). Beratung für Käufer aus Deutschland, Österreich & Schweiz.",
+    "Manuela Schinagl – Österreicherin, Brokerin in SW-Florida seit 2009. 4× Collier County Top 5 Agent (2022, 2023, 2024, 2026). Beratung für Käufer aus Deutschland, Österreich & Schweiz.",
 };
 
 const stats = [
-  ["17+", "Jahre in SW-Florida"],
+  ["30+", "Jahre in SW-Florida"],
   ["2009", "FL Real Estate License seit"],
-  ["3×", "Collier County Top 5 Agent"],
+  ["4×", "Collier County Top 5 Agent"],
   ["50", "Fünf-Sterne-Bewertungen"],
 ];
 
 const qualifications = [
-  "Florida Real Estate License – aktiv seit 2009",
-  "Licensed Real Estate Broker",
-  "Mitglied der National Association of Realtors (NAR)",
-  "Büro auf Marco Island seit 2009",
-  "Spezialisierung auf D-A-CH (Deutschland, Österreich & Schweiz)-Klientel",
+  "Licensed Real Estate Broker BK3216655 & REALTOR® – lizenziert seit 2009",
+  "Florida Notary Public (Notarin des Bundesstaates Florida)",
+  "Certified International Property Specialist (CIPS) – Spezialistin für internationale Käufer",
+  "Mitglied der National Association of REALTORS® (NAR)",
+  "Büro auf Marco Island",
+  "Spezialisierung auf lokale und internationale Kunden – Beratung auf Deutsch und Englisch",
 ];
 
-const testimonials = [
-  {
-    quote:
-      "Manuela hat uns durch den gesamten Kaufprozess begleitet – von der ersten Online-Besichtigung bis zur Schlüsselübergabe. Als Deutsche hätten wir ohne sie nie so reibungslos eine Immobilie in Florida kaufen können.",
-    author: "Klaus & Brigitte M.",
-    from: "München → Marco Island",
-  },
-  {
-    quote:
-      "Endlich ein deutschsprachiger Makler, der den amerikanischen Markt wirklich kennt. Wir haben 8% unter Listenpreis gekauft – ein Ergebnis, das für sich spricht.",
-    author: "Thomas R.",
-    from: "Hamburg → Naples, Port Royal",
-  },
-  {
-    quote:
-      "Wir haben unsere Traumimmobilie in Bonita Springs gefunden – dank Manuela. Besonders geschätzt haben wir ihre Ehrlichkeit: Sie hat uns auch von einem Objekt abgeraten, das nicht optimal war.",
-    author: "Sabine & Peter K.",
-    from: "Wien → Bonita Springs",
-  },
-  {
-    quote:
-      "Manuela analysierte den Markt präzise und empfahl Miromar Lakes in Estero – die beste Empfehlung, die ich hätte bekommen können.",
-    author: "Markus H.",
-    from: "Zürich → Estero, Miromar Lakes",
-  },
-];
 
 export default function UeberManuelaPage() {
   return (
@@ -62,8 +37,8 @@ export default function UeberManuelaPage() {
             Manuela Schinagl – Ihre Maklerin in SW-Florida
           </h1>
           <p className="mt-5 text-stone-700">
-            Als gebürtige Österreicherin lebe und arbeite ich seit mehr als 17
-            Jahren in Southwest Florida. Meine Mission: deutschsprachigen
+            Als gebürtige Österreicherin lebe und arbeite ich seit 1993 in
+            Southwest Florida. Meine Mission: deutschsprachigen
             Käufern den Weg zu ihrer Traumimmobilie ebnen – transparent, ehrlich
             und immer in Ihrem besten Interesse.
           </p>
@@ -114,7 +89,7 @@ export default function UeberManuelaPage() {
             <p>
               Mein Büro befindet sich auf Marco Island, dem Herzstück meines
               Tätigkeitsgebiets. Von hier aus betreue ich Kunden in Marco
-              Island, Naples, Bonita Springs, Estero und Fort Myers Beach –
+              Island, Naples, Bonita Springs und Estero –
               persönlich, zuverlässig und mit der tiefen Marktkenntnis, die nur
               durch jahrelange Präsenz vor Ort entsteht.
             </p>
@@ -136,17 +111,15 @@ export default function UeberManuelaPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-16">
+      <section className="mx-auto max-w-3xl px-6 py-16 text-center">
         <h2 className="font-serif text-3xl text-stone-900">Was Kunden sagen</h2>
-        <div className="mt-8 grid gap-6 md:grid-cols-2">
-          {testimonials.map((t) => (
-            <div key={t.author} className="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
-              <p className="text-stone-700">&ldquo;{t.quote}&rdquo;</p>
-              <p className="mt-4 text-sm font-medium text-stone-900">{t.author}</p>
-              <p className="text-xs text-stone-500">{t.from}</p>
-            </div>
-          ))}
+        <div className="mt-4 flex items-center justify-center gap-2 text-stone-600">
+          <Star className="h-5 w-5 fill-amber-400 text-amber-400" />
+          5,0 / 5,0 · 50 verifizierte Bewertungen auf RateMyAgent (Stand: Dezember 2026)
         </div>
+        <a href={site.rateMyAgent} target="_blank" rel="noreferrer" className="mt-6 inline-block rounded-full bg-[#0f6b5c] px-6 py-3 text-sm font-medium text-white hover:bg-[#0b5346]">
+          Bewertungen auf RateMyAgent lesen
+        </a>
       </section>
     </div>
   );
