@@ -131,6 +131,14 @@ export function SiteFooter() {
 
         <div>
           <p className="text-sm font-semibold text-white">Kontakt</p>
+          <div className="mt-3 flex items-center gap-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/manuela-headshot.jpg" alt="Manuela Schinagl" loading="lazy" decoding="async" width={112} height={140} className="h-12 w-12 shrink-0 rounded-full object-cover object-top" />
+            <div className="text-sm">
+              <p className="font-semibold text-white">Manuela Schinagl</p>
+              <p className="text-stone-400">Lizenzierte Brokerin BK3216655</p>
+            </div>
+          </div>
           <ul className="mt-3 space-y-3 text-sm">
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0" /> {site.address}
