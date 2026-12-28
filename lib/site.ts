@@ -40,9 +40,9 @@ export const regions = [
     name: "Naples",
     tagline: "Fifth Avenue, Top-Golfanlagen, luxuriöse Condos & Villen",
     image: "https://galaxy-prod.tlcdn.com/gen/9c5e58ce919b463987a7ff55c96b90ac.png",
-    medianPrice: "598.750 $ (Median, Oktober 2026)",
-    medianSource: "NABOR, Oktober 2026 – Collier County ohne Marco Island (offiziell, veröffentlicht 27. Nov. 2026)",
-    trend: "+4,1 % zum Vorjahr · Haus 750.000 $ · Condo 400.000 $ · Bestand 4.739 (−15,9 %)",
+    medianPrice: "642.500 $ (Median, November 2026)",
+    medianSource: "NABOR, November 2026 – Collier County ohne Marco Island (offiziell)",
+    trend: "+17,9 % zum Vorjahr · Haus 855.000 $ · Condo 402.500 $ · Bestand 5.070 (−15,1 %)",
     description:
       "Naples verbindet mondäne Einkaufsmeilen wie die 5th Avenue South mit erstklassigen Golfclubs und einigen der teuersten Postleitzahlen der USA – etwa Port Royal und Pelican Bay.",
     highlights: [
@@ -286,10 +286,10 @@ export const blogPosts: BlogPost[] = [
 
 export const marketStats = [
   {
-    label: "Median-Verkaufspreis Naples (Okt. 2026)",
-    value: "598.750 $",
+    label: "Median-Verkaufspreis Naples (Nov. 2026)",
+    value: "642.500 $",
     trend: "up" as "up" | "down" | "flat",
-    change: "+4,1 % zum Vorjahr · NABOR, Oktober 2026, ohne Marco Island · Bestand 4.739 (−15,9 %)",
+    change: "+17,9 % zum Vorjahr · NABOR, November 2026, ohne Marco Island · Bestand 5.070 (−15,1 %) · 6,6 Monate Verkaufsbestand",
   },
   {
     label: "Median-Verkaufspreis Marco Island (12 Monate)",
