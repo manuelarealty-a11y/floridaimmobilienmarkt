@@ -25,7 +25,7 @@ export default function MarktPage() {
       </h1>
       <p className="mt-4 max-w-2xl text-stone-600">
         Aktuelle Median-Verkaufspreise und Markttrends für Marco Island,
-        Naples, Bonita Springs und Estero – Stand 15. Dezember 2026, aus den
+        Naples, Bonita Springs und Estero – Stand 28. Dezember 2026, aus den
         offiziellen Verbandsstatistiken (NABOR, MIAAOR, CCOR) und
         MLS-Auswertungen (InfoSparks). Jede Zahl ist mit Quelle und Zeitraum
         gekennzeichnet; die Definitionen unterscheiden sich je Region
@@ -111,19 +111,20 @@ export default function MarktPage() {
           <h2 className="font-serif text-2xl text-stone-900">Was den Markt aktuell bewegt</h2>
           <ul className="mt-4 space-y-4 text-stone-700">
             <li>
-              <strong>Naples offiziell bei 598.750 $:</strong> Der
-              Median-Verkaufspreis lag im Oktober 2026 bei 598.750 $
-              (+4,1 % zum Vorjahr, NABOR, Collier County ohne Marco Island);
-              Einfamilienhäuser erreichten 750.000 $, Eigentumswohnungen
-              400.000 $ (−4,8 %). Der Bestand sank auf 4.739 Immobilien
-              (−15,9 %), der Verkaufsbestand auf 6,2 Monate.
+              <strong>Naples offiziell bei 642.500 $:</strong> Der
+              Median-Verkaufspreis lag im November 2026 bei 642.500 $
+              (+17,9 % zum Vorjahr, NABOR, Collier County ohne Marco
+              Island); Einfamilienhäuser erreichten 855.000 $ (+26,2 %),
+              Eigentumswohnungen 402.500 $ (−4,2 %). Der Bestand sank auf
+              5.070 Immobilien (−15,1 %), der Verkaufsbestand auf 6,6
+              Monate.
             </li>
             <li>
-              <strong>November in Naples nur vorläufig:</strong> Frühe
-              MLS-Auswertungen zeigen einen Median von 655.000 $ (CCOR/
-              InfoSparks) – der offizielle NABOR-Bericht erscheint erst um
-              den 25. Dezember 2026, und hochpreisige Neubau-Abschlüsse
-              verzerren den Wert nach oben.
+              <strong>November-Sprung ist ein Mix-Effekt:</strong>{" "}
+              Hochpreisige Hausverkäufe zogen den Naples-Median nach oben;
+              seit Jahresbeginn liegt er bei 600.000 $ – nur +0,8 % zum
+              Vorjahr (NABOR). Eigentumswohnungen bleiben das weichere
+              Segment.
             </li>
             <li>
               <strong>Marco Island: Bestand −24 %:</strong> 55 Verkäufe im
@@ -168,12 +169,13 @@ export default function MarktPage() {
         <div className="mt-6 grid gap-10 md:grid-cols-2">
           <ul className="space-y-4 text-stone-700">
             <li>
-              <strong>Naples:</strong> Der Oktober-Median stieg um 4,1 % auf
-              598.750 $ (NABOR, ohne Marco Island), erzielt wurden im
-              Schnitt 94,9 % des Angebotspreises – das spricht für eine
+              <strong>Naples:</strong> Der November-Median stieg um 17,9 %
+              auf 642.500 $ (NABOR, ohne Marco Island) – vor allem ein
+              Mix-Effekt hochpreisiger Hausverkäufe; erzielt wurden im
+              Schnitt 94,6 % des Angebotspreises. Das spricht für eine
               realistische, aber selbstbewusste Preisstrategie, besonders
               bei hochwertigen und Wasserlagen. Eigentumswohnungen
-              (−4,8 % im Median) brauchen mehr Preisdisziplin.
+              (−4,2 % im Median) brauchen mehr Preisdisziplin.
             </li>
             <li>
               <strong>Marco Island:</strong> Nur noch 416 Angebote
@@ -222,9 +224,9 @@ export default function MarktPage() {
       </section>
 
       <p className="mt-16 text-xs text-stone-400">
-        Hinweis: Stand 15. Dezember 2026. Die genannten Medianpreise
+        Hinweis: Stand 28. Dezember 2026. Die genannten Medianpreise
         stammen aus den jeweils gekennzeichneten Quellen und Zeiträumen
-        (NABOR Oktober 2026 für Naples ohne Marco Island; MIAAOR November
+        (NABOR November 2026 für Naples ohne Marco Island; MIAAOR November
         2026 und County Records für Marco Island; CCOR November 2026 sowie
         Worthington Realty/InfoSparks September bis November 2026 für
         Bonita Springs und Estero) und dienen der ersten Orientierung.
